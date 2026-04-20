@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Music App</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/music2.png" type="image/png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+
+  
+
+<div id="principal">
+
+    <!-- SIDEBAR -->
+    <div id="sidebar">
+
+        <div id="perfil">
+            <div id="avatar">
+                <img src="img/mari.png" alt="Avatar">
+            </div>
+            <h3>Mari</h3>
+        </div>
+
+        <div class="menu">
+            <p class="menu-titulo">MENU</p>
+            <li><i class="fa-solid fa-house"></i> Home</li>
+            <li><i class="fa-solid fa-music"></i> Generos</li>
+            <li><i class="fa-solid fa-compact-disc"></i> Albums</li>
+            <li><i class="fa-solid fa-user"></i> Artistas</li>
+            <li><i class="fa-solid fa-podcast"></i> Podcast</li>
+        </div>
+
+        <div class="menu">
+            <p class="menu-titulo">LIBRARY</p>
+             <li><i class="fa-solid fa-heart"></i> Favoritos</li>
+             <li><i class="fa-solid fa-fire"></i> Popular</li>
+             <li><i class="fa-solid fa-folder"></i> Mi musica</li>
+        </div>
+
+        <div class="lyrics-box">
+
+    <div class="lyrics-header">
+        <div class="lyrics-album"></div>
+        <div>
+            <p class="lyrics-song">Need To Know</p>
+            <p class="lyrics-artist">Doja Cat</p>
+        </div>
+    </div>
+
+    <div class="lyrics-content">
+        <p class="active-line">You never got to bloom</p>
+        <p>They cut you from the stem</p>
+        <p>You're innocent at birth</p>
+        <p>Until you understand</p>
+        <p>Repeat every word that you say to me</p>
+        <p>They put you to use or put you to sleep</p>
+    </div>
+
+</div>
+
+    </div>
+
+    <!-- CONTENIDO -->
+    <div id="contenido">
+
+        <!-- IZQUIERDA -->
+        <div id="main">
+
+            <h1>HOME</h1>
+
+             <div class="banner">
+    <div class="banner-text">
+        <h4>BARR MUSIC</h4>
+        <h1>Listen to the latest songs all the time</h1>
+        <p>Barr Music, puedes obtener música gratis en cualquier lugar y en cualquier momento</p>
+        <button>Explorar ahora</button>
+    </div>
+           
+</div>
+
+            <div class="titulo-seccion">
+                <h3>PlayList</h3>
+                <a href="#" class="see-more">See More</a>
+            </div>
+
+            <div class="playlist-grid">
+
+                <div class="playlist-card" data-src="music/Crystal Castles - Courtship Dating.mp3" data-title="Crystal Castles" data-artist="FloyyMenor, Cris MJ" data-cover="img/gataonly.jpg">
+                    <div class="playlist-card-img">
+                        <img src="img/alice.png" alt="Courtship Dating">
+                        <div class="playlist-card-play"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <p class="playlist-card-title">Courtship Dating</p>
+                    <p class="playlist-card-artist">Crystal Castles</p>
+                </div>
+
+                <div class="playlist-card" data-src="music/Shadow.mp3" data-title="Dracula" data-artist="Tame Impala, Jennie" data-cover="img/dracula.jpg">
+                    <div class="playlist-card-img">
+                        <img src="img/sidewalk.png" alt="Shadow">
+                        <div class="playlist-card-play"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <p class="playlist-card-title">Shadows</p>
+                    <p class="playlist-card-artist">Sidewalk and Skeleton</p>
+                </div>
+
+                <div class="playlist-card" data-src="music/embarace.mp3" data-title="Bad Angel" data-artist="Anyma, LISA" data-cover="img/angel.jpg">
+                    <div class="playlist-card-img">
+                        <img src="img/pastel.png" alt="EMBARACE">
+                        <div class="playlist-card-play"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <p class="playlist-card-title">EMBARACE</p>
+                    <p class="playlist-card-artist">Pastel Ghost</p>
+                </div>
+
+                <div class="playlist-card" data-src="music/Cigarettes out the Window.mp3" data-title="São Paulo" data-artist="The Weeknd" data-cover="img/saopaulo.png">
+                    <div class="playlist-card-img">
+                        <img src="img/tv.png" alt="São Paulo">
+                        <div class="playlist-card-play"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <p class="playlist-card-title">Cigarettes</p>
+                    <p class="playlist-card-artist">TV Girl</p>
+                </div>
+
+            </div>
+
+            <div class="titulo-seccion">
+                <h3>Trending</h3>
+                <a href="#" class="see-more">See More</a>
+            </div>
+
+             <div class="trending">
+
+    <div class="trend-item">
+        <span class="number">01</span>
+
+        <img src="img/arirang.png" class="trend-img">
+
+        <div class="trend-info">
+            <p class="trend-title">They Don't Know 'Bout Us</p>
+            <p class="trend-artist">BTS · K-Pop</p>
+        </div>
+
+        <div class="trend-bar">
+            <div class="progress"></div>
+        </div>
+
+        <span class="time">4:04</span>
+
+        <div class="play-btn">
+            <i class="fa-solid fa-play"></i>
+        </div>
+    </div>
+
+
+    <div class="trend-item">
+        <span class="number">02</span>
+
+        <img src="img/glass.png" class="trend-img">
+
+        <div class="trend-info">
+            <p class="trend-title">Char</p>
+            <p class="trend-artist">Crystal Castles · Electroclash</p>
+        </div>
+
+        <div class="trend-bar">
+            <div class="progress"></div>
+        </div>
+
+        <span class="time">2:52</span>
+
+        <div class="play-btn">
+            <i class="fa-solid fa-play"></i>
+        </div>
+    </div>
+
+</div>
+
+        </div>
+
+        <!-- DERECHA -->
+        <div id="right">
+
+            <div class="top-bar">
+              <div class="notification">
+                <i class="fa-regular fa-bell"></i>
+                <span class="badge">•</span>
+               
+              </div>
+
+             <div class="search-box">
+             <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text" placeholder="Explorar">
+    </div>
+</div>
+
+            <div id="topartist">
+                <h3>Top Artist</h3>
+
+                <div class="artist">
+                    <div class="artist-img">
+                        <img src="IMG/bts.png" alt="BTS">
+                    </div>
+                    <div>
+                        <p class="nombre">BTS</p>
+                        <p class="seguidores">84.1M Followers</p>
+                    </div>
+                </div>
+
+                <div class="artist">
+                    <div class="artist-img">
+                        <img src="IMG/enhypen.png" alt="ENHYPEN">
+                    </div>
+                    <div>
+                        <p class="nombre">ENHYPEN</p>
+                        <p class="seguidores">14.5M Followers</p>
+                    </div>
+                </div>
+
+                <div class="artist">
+                    <div class="artist-img">
+                        <img src="IMG/cc.png" alt="Crystal Castles">
+                    </div>
+                    <div>
+                        <p class="nombre">Crystal Castles</p>
+                        <p class="seguidores">8.1M Followers</p>
+                    </div>
+                </div>
+            </div>
+
+           <div id="player">
+    
+        <div class="player-top">
+    <div class="player-img">
+        <img src="img/smear.png" alt="Doja Cat">
+    </div>
+
+    <div class="song-info">
+        <p class="song">Pap Smear</p>
+        <p class="artist-name">Crystal Castles ♡</p>
+    </div>
+</div>
+
+    <!-- BARRA DE PROGRESO -->
+      <div class="equalizer-big" id="equalizer">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+    <!-- PROGRESS BAR -->
+    <div class="player-progress-container">
+        <span class="player-time" id="currentTime">0:00</span>
+        <div class="player-progress-bar" id="progressBar">
+            <div class="player-progress-fill" id="progressFill"></div>
+        </div>
+        <span class="player-time" id="totalTime">0:00</span>
+    </div>
+
+    <audio id="audio">
+        <source id="audioSource" src="" type="audio/mpeg">
+    </audio>
+
+    <div class="player-controls">
+        <i class="fa-solid fa-backward-step"></i>
+        <div class="play-btn" id="playBtn">
+            <i class="fa-solid fa-play" id="playIcon"></i>
+        </div>
+        <i class="fa-solid fa-forward-step"></i>
+    </div>
+
+</div>
+
+    </div>
+
+</div>
+
+
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<script>
+  const audio = document.getElementById('audio');
+  const audioSource = document.getElementById('audioSource');
+  const songTitle = document.querySelector('.song');
+  const artistName = document.querySelector('.artist-name');
+  const playerImg = document.querySelector('.player-img img');
+  const playIcon = document.getElementById('playIcon');
+  const playBtn = document.getElementById('playBtn');
+  const equalizer = document.getElementById('equalizer');
+  const playlistCards = document.querySelectorAll('.playlist-card');
+
+  // Playlist card click handlers
+  playlistCards.forEach(card => {
+    card.addEventListener('click', function() {
+      const src = this.getAttribute('data-src');
+      const title = this.getAttribute('data-title');
+      const artist = this.getAttribute('data-artist');
+      const cover = this.getAttribute('data-cover');
+
+      audioSource.src = src;
+      audio.load();
+      audio.play();
+
+      // Update player info
+      if (songTitle) songTitle.textContent = title;
+      if (artistName) artistName.textContent = artist;
+      if (playerImg) playerImg.src = cover;
+
+      // Update active card
+      playlistCards.forEach(c => c.classList.remove('active'));
+      this.classList.add('active');
+
+      // Switch icon to pause
+      if (playIcon) {
+        playIcon.classList.remove('fa-play');
+        playIcon.classList.add('fa-pause');
+      }
+
+      // Activate equalizer animation
+      if (equalizer) {
+        equalizer.classList.add('playing');
+      }
+    });
+  });
+
+  // Play/pause button in the player
+  if (playBtn) {
+    playBtn.addEventListener('click', function() {
+      if (audio.paused) {
+        audio.play();
+        if (playIcon) {
+          playIcon.classList.remove('fa-play');
+          playIcon.classList.add('fa-pause');
+        }
+        if (equalizer) equalizer.classList.add('playing');
+      } else {
+        audio.pause();
+        if (playIcon) {
+          playIcon.classList.remove('fa-pause');
+          playIcon.classList.add('fa-play');
+        }
+        if (equalizer) equalizer.classList.remove('playing');
+      }
+    });
+  }
+
+  // When song ends, reset icon
+  audio.addEventListener('ended', function() {
+    if (playIcon) {
+      playIcon.classList.remove('fa-pause');
+      playIcon.classList.add('fa-play');
+    }
+    if (equalizer) equalizer.classList.remove('playing');
+  });
+</script>
+</html>
